@@ -11,5 +11,5 @@ Welcome to the TTOS0100 wiki!
 
 * joonasy
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
