@@ -9,7 +9,7 @@ Welcome to the TTOS0100 wiki!
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* joonasy
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn]()
 
