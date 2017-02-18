@@ -52,9 +52,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Opiskelija
-Ohjaaja
-2. Ohjaaja
+Opiskelija  
+Ohjaaja  
+2. Ohjaaja  
 
 
 ## Sidosryhmäkuva (Stakeholder map)
