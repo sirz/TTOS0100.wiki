@@ -54,27 +54,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
-  * 
   * Arvo: Uskalikot, vaikuttajat
-
-# Profiili 2
-
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * 
-  * Arvo: Uskalikot, vaikuttajat
-
-# Profiili 3
-
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * 
-  * Arvo: Uskalikot, vaikuttajat
-
 
 ### Ryhmä/segmentti:
 
