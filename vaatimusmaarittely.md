@@ -3,7 +3,9 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](Asiakastarina 1)
+* [Asiakastarina](Asiakastarina-1)
+* [Käyttötapaus 1](Kayttotapaus-1)
+* [Käyttötapaus 2](Kayttotapaus-2)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
@@ -19,13 +21,13 @@
 
 ## Johdanto
 
-Tilaaja Karo haluaa, että hänellä suunnitellaan opinnäytetyöprosessiin sopiva järjestelmä.
-Karo on tehnyt itseisarviointiin jonkunlaisen alkeellisen version.
+Tilaaja Karo haluaa, että hänellä suunnitellaan opinnäytetyöprosessiin sopiva järjestelmä.  
+Karo on tehnyt itseisarviointiin jonkunlaisen alkeellisen version.  
 
 ### Palvelukuvaus
 
-Tilaaja haluaa, että järjestelmä on mahdollisimman automaattinen. Järjestelmällä tulisi pystyä tekemään vähintään nykyisen opinnäytetyöprosessin mukaiset toiminpiteet.
-Opiskelija täyttää opinnäytetyöaiheen ehdotuksen ja tallentaa sen.
+Tilaaja haluaa, että järjestelmä on mahdollisimman automaattinen. Järjestelmällä tulisi pystyä tekemään vähintään nykyisen opinnäytetyöprosessin mukaiset toiminpiteet.  
+Opiskelija täyttää opinnäytetyöaiheen ehdotuksen ja tallentaa sen.  
 
 
 ## Asiakastarina
