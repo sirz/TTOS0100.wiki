@@ -15,18 +15,14 @@
 * [Ominaisuudet](#ominaisuudet)
 * [Testitapaukset](#testitapaukset)
 
-
 ## Johdanto
 
 Tilaaja Karo haluaa, että hänellä suunnitellaan opinnäytetyöprosessiin sopiva järjestelmä.  
 Karo on tehnyt itseisarviointiin jonkunlaisen alkeellisen version. Tilaaja haluaa, että järjestelmä on mahdollisimman automaattinen.  
 Järjestelmällä tulisi pystyä tekemään vähintään nykyisen opinnäytetyöprosessin mukaiset toiminpiteet.  
 
-
-
 ## Asiakastarina
 Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvioijat arviovat ja opiskelijalle tulee sähköpostia, että nyt arviointisovellukseen on tullut arvioijilta kommentteja ja parannusehdotuksia. Opiskelija tekee ehdotetut muutokset ja palauttaa päivitetyn version. Opiskelija saa sähköpostiinsa ilmoituksen, kun opinnäytetyö on mahdollisesti hyväksytty ja arvioitu.
-
 
 ## Sidosryhmät ja profiilikuvaukset
 ![](https://github.com/sirz/TTOS0100/wiki/sidosryhmat.png)
@@ -42,7 +38,11 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 ..*[Profiili 6 - Koulutusvastaava Matias](profiili-6-vastaava-matias)  
 
 ## Asiakaspolku
+Opiskelija Petrin asiakaspolku.
+![](https://github.com/sirz/TTOS0100/wiki/polkua.png)
 
+## Tarttumapintakaavio
+![](https://github.com/sirz/TTOS0100/wiki/tarttuma.png)
 ## Käyttötapaus
 
 ## Toiminnalliset vaatimukset
