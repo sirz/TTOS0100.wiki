@@ -46,7 +46,7 @@ Opiskelija Petrin asiakaspolku.
 
 ## Käyttötapaus
 * [Käyttötapaus 1 - Sisäänkirjautuminen](käyttötapaus-1-kirjautuminen)  
-* {Käyttötapaus 2 - Arviointi}(käyttötapaus-2-arviointi)  
+* [Käyttötapaus 2 - Arviointi](käyttötapaus-2-arviointi)  
 
 ## Toiminnalliset vaatimukset
 
