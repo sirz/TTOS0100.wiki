@@ -39,7 +39,7 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 * Tilaaja  
 ..*[Profiili 5 - Tilaaja Samuel](profiili-5-tilaaja-samuel)  
 * Koulutusvastaava  
-..*[Profiili 6 - Koulutusvastaava Matias](profiili-5-vastaava-matias)  
+..*[Profiili 6 - Koulutusvastaava Matias](profiili-6-vastaava-matias)  
 
 
 ## Käyttötapaus
