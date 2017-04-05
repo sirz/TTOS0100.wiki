@@ -39,11 +39,14 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 
 ## Asiakaspolku
 Opiskelija Petrin asiakaspolku.
-![](https://github.com/sirz/TTOS0100/wiki/polkua.png)
+![](https://github.com/sirz/TTOS0100/wiki/polkua.png)  
 
 ## Tarttumapintakaavio
-![](https://github.com/sirz/TTOS0100/wiki/tarttuma.png)
+![](https://github.com/sirz/TTOS0100/wiki/tarttuma.png)  
+
 ## Käyttötapaus
+* [Käyttötapaus 1 - Sisäänkirjautuminen](käyttötapaus-1-kirjautuminen)  
+* {Käyttötapaus 2 - Arviointi}(käyttötapaus-2-arviointi)  
 
 ## Toiminnalliset vaatimukset
 
