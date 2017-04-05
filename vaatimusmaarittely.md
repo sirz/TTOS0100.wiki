@@ -30,19 +30,16 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 
 ## Sidosryhmät ja profiilikuvaukset
 ![](https://github.com/sirz/TTOS0100/wiki/sidosryhmat.png)
-* Opiskelijat  
+* Opiskelijat - Opinnäytetyö edessä. Käyttävät palvelua opparinsa arvoitavaksi annettavaksi, sekä itse- ja vertaisarviointiin.  
 ..*[Profiili 1 - Opiskelija Petri](profiili-1-opiskelija-Petri)  
 ..*[Profiili 2 - Vertaisarvioija Olli](profiili-2-vertaisarvioija-Olli)  
-* Ohjaajat  
+* Ohjaajat - Ohjaa opinnäytetyön etenemistä ja osallistuu arviointiin.  
 ..*[Profiili 3 - 1. Ohjaaja Sakke](profiili-3-ohjaaja-sakke)  
 ..*[Profiili 4 - 2. Ohjaaja Vimppa](profiili-4-ohjaaja-vimppa)  
 * Tilaaja  
 ..*[Profiili 5 - Tilaaja Samuel](profiili-5-tilaaja-samuel)  
-* Koulutusvastaava  
+* Koulutusvastaava  - Hyväksyy aiheen ja määrää ohjaajat. Osallistuu työn arviointiin lopuksi.  
 ..*[Profiili 6 - Koulutusvastaava Matias](profiili-6-vastaava-matias)  
-
-
-## Käyttötapaus
 
 ## Asiakaspolku
 
