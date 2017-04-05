@@ -31,23 +31,16 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 ## Sidosryhmät ja profiilikuvaukset
 ![](https://github.com/sirz/TTOS0100/wiki/sidosryhmat.png)
 * Opiskelijat
+..*[Profiili 1 - Opiskelija Petri](profiili-1-opiskelija-Petri)
+..*[Profiili 2 - Vertaisarvioija Olli](profiili-2-vertaisarvioija-Olli)
 * Ohjaajat
+..*[Profiili 3 - 1. Ohjaaja Sakke](profiili-3-ohjaaja-sakke)
+..*[Profiili 4 - 2. Ohjaaja Vimppa](profiili-4-ohjaaja-vimppa)
 * Tilaaja
+..*[Profiili 5 - Tilaaja Samuel](profiili-5-tilaaja-samuel)
 * Koulutusvastaava
+..*[Profiili 6 - Koulutusvastaava Matias](profiili-5-vastaava-matias)
 
-# Profiili 1
-
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Paavo
-  * Who on 22 vuotias tradenomi. 
-  * Arvo: Uskalikot, vaikuttajat
-  
-Opiskelija  
-Ohjaaja  
-2. Ohjaaja  
-Kyberman  
-Opintovastaava  
 
 ## Käyttötapaus
 
