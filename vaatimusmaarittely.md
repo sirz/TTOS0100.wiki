@@ -19,11 +19,21 @@
 ## Johdanto
 
 Tilaaja Karo haluaa, että hänellä suunnitellaan opinnäytetyöprosessiin sopiva järjestelmä.  
-Karo on tehnyt itseisarviointiin jonkunlaisen alkeellisen version. Tilaaja haluaa, että järjestelmä on mahdollisimman automaattinen. Järjestelmällä tulisi pystyä tekemään vähintään nykyisen opinnäytetyöprosessin mukaiset toiminpiteet.  
-Opiskelija täyttää opinnäytetyöaiheen ehdotuksen ja tallentaa sen.  
+Karo on tehnyt itseisarviointiin jonkunlaisen alkeellisen version. Tilaaja haluaa, että järjestelmä on mahdollisimman automaattinen.  
+Järjestelmällä tulisi pystyä tekemään vähintään nykyisen opinnäytetyöprosessin mukaiset toiminpiteet.  
+
 
 
 ## Asiakastarina
+Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvioijat arviovat ja opiskelijalle tulee sähköpostia, että nyt arviointisovellukseen on tullut arvioijilta kommentteja ja parannusehdotuksia. Opiskelija tekee ehdotetut muutokset ja palauttaa päivitetyn version. Opiskelija saa sähköpostiinsa ilmoituksen, kun opinnäytetyö on mahdollisesti hyväksytty ja arvioitu.
+
+
+## Sidosryhmät ja profiilikuvaukset
+![](https://github.com/sirz/TTOS0100/wiki/sidosryhmat.png)
+* Opiskelijat
+* Ohjaajat
+* Tilaaja
+* Koulutusvastaava
 
 # Profiili 1
 
@@ -32,9 +42,7 @@ Opiskelija täyttää opinnäytetyöaiheen ehdotuksen ja tallentaa sen.
   * Paavo
   * Who on 22 vuotias tradenomi. 
   * Arvo: Uskalikot, vaikuttajat
-
-## Sidosryhmät ja profiilikuvaukset
-
+  
 Opiskelija  
 Ohjaaja  
 2. Ohjaaja  
@@ -56,3 +64,4 @@ Opintovastaava
 ## Ominaisuudet
 
 ## Testitapaukset
+
