@@ -33,7 +33,7 @@ Opiskelija palauttaa opinnäytetyönsä arviointisovellukseen. Määritetyt arvi
 * Opiskelijat  
 ..*[Profiili 1 - Opiskelija Petri](profiili-1-opiskelija-Petri)  
 ..*[Profiili 2 - Vertaisarvioija Olli](profiili-2-vertaisarvioija-Olli)  
-* Ohjaajat
+* Ohjaajat  
 ..*[Profiili 3 - 1. Ohjaaja Sakke](profiili-3-ohjaaja-sakke)  
 ..*[Profiili 4 - 2. Ohjaaja Vimppa](profiili-4-ohjaaja-vimppa)  
 * Tilaaja  
