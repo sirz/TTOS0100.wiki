@@ -10,4 +10,4 @@ Kirjautuminen arviointisovellukseen
 4. Päästään sisään.  
 
 #Poikkeukset
-Ei päästä sisään
+P1 Ei päästä sisään

@@ -14,3 +14,6 @@ Arvioinnin antaminen
 7. Arvoi opparin.  
 8. Tallentaa arvosanan.  
 9. Opiskelijalle lähetetään ilmoitus etenemisestä.  
+
+#Poikkeukset
+P1 x. vaihe hajoo
